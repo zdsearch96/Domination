@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 20px;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 50px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    margin : 10px;
+    cursor : pointer;
+    border : none;
+    background-color: #3498db;
+    color: white;
+    border-radius: 5px;
+}
+
+#boxContainer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 20px;
+    border: 1px solid #ccc;
+}
